@@ -4,7 +4,7 @@ The facts about this repo for an AI session. The development process is not in t
 
 ## What it is
 
-A prototype console app for the StoryCAD Prompt Generator. It loads three JSON data files and prints story prompts from a menu of five profiles. `devdocs/README.md` says the Prompt Generator is planned as a Blazor WASM site in this repo.
+A prototype console app for the StoryCAD Prompt Generator. It loads three JSON data files and prints story prompts from a menu of five profiles. The Prompt Generator is planned as a Blazor WASM site in this repo.
 
 ## Parts
 
@@ -12,6 +12,7 @@ A prototype console app for the StoryCAD Prompt Generator. It loads three JSON d
 |------|---------------|
 | `PromptGenerator/PromptGenerator.csproj` | The console app, .NET 10. One source file, `Program.cs` |
 | `PromptGenerator/Data/` | `Controls.json`, `Lists.json`, `Tools.json` |
-| `devdocs/` | Design and research notes |
 
 The repo has no solution file and no tests. It states no build command.
+
+Issue notes, designs, research and status logs never go in this repo. It is public. The development process says where they go.
